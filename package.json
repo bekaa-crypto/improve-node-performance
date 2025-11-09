@@ -1,16 +1,32 @@
 {
   "name": "performance-example",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "A small Express server demonstrating event loop blocking and Node.js performance testing.",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "node",
+    "express",
+    "performance",
+    "event-loop",
+    "pm2"
+  ],
+  "author": "bekaa.dev",
   "license": "ISC",
   "dependencies": {
     "express": "^4.19.2",
     "pm2": "^5.4.2"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bekaa-crypto/improve-node-performance.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/bekaa-crypto/improve-node-performance/issues"
+  },
+  "homepage": "https://github.com/bekaa-crypto/improve-node-performance#readme"
 }
